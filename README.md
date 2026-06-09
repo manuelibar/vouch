@@ -37,9 +37,9 @@ See `docs/reference/cli-api.md` for the stable command contract.
 
 Repo-local skills live under `skills/`:
 
-- `vouch-review-session`
-- `vouch-learning-roadmap`
-- `vouch-transfer-roadmap`
+- `reviewer`
+- `teacher`
+- `knowledge-transfer`
 
 Install them into the local Codex skills directory with:
 
@@ -52,9 +52,9 @@ The skills call the CLI JSON/porcelain APIs; they do not add agent behavior to t
 The skills include deterministic Go helper scripts:
 
 ```sh
-go run skills/vouch-review-session/scripts/build_review_record.go --help
-go run skills/vouch-learning-roadmap/scripts/build_learning_packet.go --help
-go run skills/vouch-transfer-roadmap/scripts/build_transfer_plan.go --help
+go run skills/reviewer/scripts/build_review_record.go --help
+go run skills/teacher/scripts/build_learning_packet.go --help
+go run skills/knowledge-transfer/scripts/build_transfer_plan.go --help
 ```
 
 Validate skill structure and scripts with:

@@ -1,9 +1,9 @@
 ---
-name: vouch-review-session
+name: reviewer
 description: Agent-assisted human review workflow for VOUCH repositories. Use when asked to review a branch, changed scopes, or explicit source ranges and produce VOUCH-compliant review or endorsement records through the agent-agnostic `vouch` CLI.
 ---
 
-# VOUCH Review Session
+# VOUCH Reviewer
 
 Guide a human review without treating the agent as the knowledge holder. The CLI is the only record API; the agent may explain, challenge, summarize, and prepare JSON, but L2 endorsement requires an explicit human statement.
 

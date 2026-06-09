@@ -1,6 +1,6 @@
 # Learning Packet Format
 
-The learning roadmap skill produces a temporary skill-shaped packet optimized for an agent-assisted learning session.
+The teacher skill produces a temporary skill-shaped packet optimized for an agent-assisted learning session.
 
 ## Directory Shape
 

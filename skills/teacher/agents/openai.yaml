@@ -1,0 +1,4 @@
+interface:
+  display_name: "VOUCH Teacher"
+  short_description: "Teach from VOUCH knowledge gaps."
+  default_prompt: "Use VOUCH teacher to create an ordered onboarding or re-endorsement packet from report JSON."

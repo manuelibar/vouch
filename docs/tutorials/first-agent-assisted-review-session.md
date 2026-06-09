@@ -16,7 +16,7 @@ A valid agent-assisted review must record the human identity and record-level ag
 vouch scope resolve --base main --head HEAD --format json
 ```
 
-The review session skill asks the agent interaction to prepare a review path over the resolved final branch diff. The agent may summarize call paths, identify prerequisite files, propose evidence commands, and ask the human to explain behavior.
+The reviewer skill asks the agent interaction to prepare a review path over the resolved final branch diff. The agent may summarize call paths, identify prerequisite files, propose evidence commands, and ask the human to explain behavior.
 
 The human remains the source of endorsement. The agent can guide, challenge, and summarize, but it cannot endorse for a person.
 

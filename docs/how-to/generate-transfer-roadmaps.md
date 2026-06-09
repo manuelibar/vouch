@@ -1,6 +1,6 @@
 # Use The Transfer Roadmap Skill
 
-Use the transfer roadmap skill to compare knowledge between people and build a knowledge-transfer plan.
+Use the knowledge-transfer skill to compare knowledge between people and build a knowledge-transfer plan.
 
 ## Gather VOUCH Context
 
@@ -19,6 +19,6 @@ The plan should prioritize:
 
 ## Generate A Pairing Packet
 
-Ask the transfer roadmap skill to emit a `skill-packet` when the output should drive an agent-assisted pairing session.
+Ask the knowledge-transfer skill to emit a `skill-packet` when the output should drive an agent-assisted pairing session.
 
 The packet should include suggested session order, prerequisite nodes, evidence commands, and target `vouch record endorsement` commands for the receiving person.

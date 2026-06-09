@@ -1,4 +1,0 @@
-interface:
-  display_name: "VOUCH Learning Roadmap"
-  short_description: "Build learning packets from VOUCH state."
-  default_prompt: "Use VOUCH learning roadmap to create an ordered onboarding or re-endorsement packet from report JSON."

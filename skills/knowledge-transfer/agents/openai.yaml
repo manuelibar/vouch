@@ -1,0 +1,4 @@
+interface:
+  display_name: "VOUCH Knowledge Transfer"
+  short_description: "Plan handoffs from VOUCH coverage."
+  default_prompt: "Use VOUCH knowledge-transfer to compare source and target reports and produce a scoped transfer plan."

@@ -1,11 +1,11 @@
 ---
-name: vouch-learning-roadmap
+name: teacher
 description: Generate person-specific VOUCH learning packets and roadmaps from CLI report and scope JSON. Use for onboarding, return-from-vacation catch-up, re-endorsement planning, or moving unknown/reviewed scopes toward human endorsement.
 ---
 
-# VOUCH Learning Roadmap
+# VOUCH Teacher
 
-Create a learning plan from current VOUCH state. The output may be Markdown, JSON, or a temporary skill-shaped packet. Do not create endorsements; suggest exact CLI commands for the human to run after review.
+Teach a person the source areas they do not currently know according to VOUCH state. The output may be Markdown, JSON, or a temporary skill-shaped packet. Do not create endorsements; suggest exact CLI commands for the human to run after review.
 
 ## Gather Context
 

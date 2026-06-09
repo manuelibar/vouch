@@ -4,7 +4,7 @@ This tutorial generates a temporary learning packet for one person and one entry
 
 ## 1. Choose The Human And Entry Point
 
-The learning roadmap skill compares the target person's current coverage against the selected scope, policies, and dependency graph.
+The teacher skill compares the target person's current coverage against the selected scope, policies, and dependency graph.
 
 It gathers VOUCH context with commands such as:
 
@@ -59,4 +59,4 @@ vouch record endorsement \
 
 ## 4. Produce A Markdown Roadmap Instead
 
-Ask the learning roadmap skill to emit Markdown when the roadmap should be reviewed or stored by people outside an agent session.
+Ask the teacher skill to emit Markdown when the roadmap should be reviewed or stored by people outside an agent session.

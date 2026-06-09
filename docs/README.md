@@ -31,8 +31,8 @@ How-to guides solve specific operating tasks.
 - [Record reviewed scopes](how-to/record-reviewed-scopes.md)
 - [Record endorsed scopes](how-to/record-endorsed-scopes.md)
 - [Document strategic ignorance](how-to/document-strategic-ignorance.md)
-- [Use the learning roadmap skill](how-to/generate-learning-roadmaps.md)
-- [Use the transfer roadmap skill](how-to/generate-transfer-roadmaps.md)
+- [Use the teacher skill](how-to/generate-learning-roadmaps.md)
+- [Use the knowledge-transfer skill](how-to/generate-transfer-roadmaps.md)
 - [Run reports in CI/CD](how-to/run-reports-in-ci-cd.md)
 
 ## Reference

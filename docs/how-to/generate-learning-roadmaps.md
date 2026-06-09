@@ -1,6 +1,6 @@
 # Use The Learning Roadmap Skill
 
-Use the learning roadmap skill to generate a person-specific roadmap for moving from unknown or reviewed code toward endorsement.
+Use the teacher skill to generate a person-specific roadmap for moving from unknown or reviewed code toward endorsement.
 
 ## Gather VOUCH Context
 
@@ -13,7 +13,7 @@ The skill uses this context to build an ordered learning path with exact source 
 
 ## Generate A Skill Packet
 
-Ask the learning roadmap skill to emit a `skill-packet` when the next step is an agent-assisted learning session.
+Ask the teacher skill to emit a `skill-packet` when the next step is an agent-assisted learning session.
 
 The packet should include:
 

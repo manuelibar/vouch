@@ -52,7 +52,7 @@ Reviewer:
 Records reviewed or endorsed scopes after a human review, pairing session, or agent-assisted skill.
 
 New team member:
-Uses a VOUCH learning roadmap skill to follow a guided roadmap from entrypoints to dependencies.
+Uses a VOUCH teacher skill to follow a guided roadmap from entrypoints to dependencies.
 
 Skill author:
 Builds agent workflows on top of stable VOUCH CLI JSON and porcelain output.
@@ -75,9 +75,9 @@ Uses stable porcelain output to gate critical policies without parsing human rep
 - Reports can identify knowledge silos and policy gaps.
 - CI can consume stable porcelain output and fail on policy violations.
 - CLI JSON output can provide skills with exact paths, LOC ranges, hashes, ignored status, policies, and current coverage.
-- The review session skill can guide a human through a branch or scope and then call CLI record APIs.
-- The learning roadmap skill can generate a packet with exact paths, LOC ranges, hashes, prerequisites, evidence commands, and suggested endorsements.
-- The transfer roadmap skill can compare two people and generate a knowledge-transfer roadmap.
+- The reviewer skill can guide a human through a branch or scope and then call CLI record APIs.
+- The teacher skill can generate a packet with exact paths, LOC ranges, hashes, prerequisites, evidence commands, and suggested endorsements.
+- The knowledge-transfer skill can compare two people and generate a knowledge-transfer roadmap.
 
 ## Core Model
 
@@ -302,7 +302,7 @@ Required CLI capabilities:
 }
 ```
 
-The review session skill uses these APIs to conduct agent-assisted review sessions. The learning roadmap skill uses them to build source-cited learning packets. The transfer roadmap skill uses them to compare two people's current coverage and propose a transfer path.
+The reviewer skill uses these APIs to conduct agent-assisted review sessions. The teacher skill uses them to build source-cited learning packets. The knowledge-transfer skill uses them to compare two people's current coverage and propose a transfer path.
 
 ## Configuration
 

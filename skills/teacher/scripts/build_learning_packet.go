@@ -67,7 +67,7 @@ func run(args []string) error {
 	fs.StringVar(&reportPath, "report", "", "Path to vouch report JSON.")
 	fs.StringVar(&outPath, "out", "", "Output packet directory.")
 	fs.StringVar(&person, "person", "", "Target person. Defaults to report meta.person.")
-	fs.StringVar(&title, "title", "VOUCH Learning Roadmap", "Packet title.")
+	fs.StringVar(&title, "title", "VOUCH Teacher Packet", "Packet title.")
 	fs.IntVar(&limit, "limit", 25, "Maximum learning nodes.")
 	fs.BoolVar(&force, "force", false, "Replace an existing output directory.")
 	if err := fs.Parse(args); errors.Is(err, flag.ErrHelp) {

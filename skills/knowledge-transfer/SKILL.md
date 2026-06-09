@@ -1,11 +1,11 @@
 ---
-name: vouch-transfer-roadmap
+name: knowledge-transfer
 description: Build VOUCH knowledge-transfer plans by comparing source and target people. Use for offboarding, notice-period transfer, vacation handoff, silo reduction, or pairing plans driven by exact VOUCH coverage.
 ---
 
-# VOUCH Transfer Roadmap
+# VOUCH Knowledge Transfer
 
-Compare two people’s current VOUCH coverage and produce a transfer plan. The source person may teach; the target person must explicitly review or endorse before records are written.
+Compare two people’s current VOUCH coverage and produce a knowledge-transfer plan. The source person may teach; the target person must explicitly review or endorse before records are written.
 
 ## Gather Context
 

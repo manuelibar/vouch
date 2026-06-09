@@ -8,9 +8,9 @@ The CLI is the stable local API. Skills may use any agent runtime, but they must
 
 The MVP defines three skills:
 
-- review session skill
-- learning roadmap skill
-- transfer roadmap skill
+- reviewer skill
+- teacher skill
+- knowledge-transfer skill
 
 These skills are product scope, but they are not top-level CLI commands.
 

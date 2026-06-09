@@ -36,7 +36,7 @@ func TestReviewRecordPayloadSkipsIgnoredScopesAndRequiresExplicitEndorsement(t *
 		},
 	})
 
-	result := runScript(t, "skills/vouch-review-session/scripts/build_review_record.go",
+	result := runScript(t, "skills/reviewer/scripts/build_review_record.go",
 		"--scopes", scopesPath,
 		"--out", outPath,
 		"--human", "Ada Lovelace <ada@example.com>",
@@ -81,7 +81,7 @@ func TestReviewRecordRejectsUnresolvedOrIgnoredEndorsement(t *testing.T) {
 		"scopes":  []any{scope("internal/generated/schema.go", 1, 8, scopeOptions{Ignored: true})},
 	})
 
-	result := runScriptNoCheck(t, "skills/vouch-review-session/scripts/build_review_record.go",
+	result := runScriptNoCheck(t, "skills/reviewer/scripts/build_review_record.go",
 		"--scopes", scopesPath,
 		"--out", outPath,
 		"--human", "Ada Lovelace <ada@example.com>",
@@ -107,7 +107,7 @@ func TestLearningPacketSelectsUnknownAndReviewedScopesOnly(t *testing.T) {
 	outDir := filepath.Join(tmp, "packet")
 	writeJSON(t, reportPath, learningReport())
 
-	result := runScript(t, "skills/vouch-learning-roadmap/scripts/build_learning_packet.go",
+	result := runScript(t, "skills/teacher/scripts/build_learning_packet.go",
 		"--report", reportPath,
 		"--out", outDir,
 		"--person", "Grace Hopper <grace@example.com>",
@@ -168,7 +168,7 @@ func TestTransferPlanSelectsSourceEndorsedTargetGaps(t *testing.T) {
 	writeJSON(t, sourceReport, transferReport("Ada Lovelace <ada@example.com>", true))
 	writeJSON(t, targetReport, transferReport("Grace Hopper <grace@example.com>", false))
 
-	result := runScript(t, "skills/vouch-transfer-roadmap/scripts/build_transfer_plan.go",
+	result := runScript(t, "skills/knowledge-transfer/scripts/build_transfer_plan.go",
 		"--source-report", sourceReport,
 		"--target-report", targetReport,
 		"--source", "Ada Lovelace <ada@example.com>",
@@ -214,7 +214,7 @@ func TestTransferPlanRejectsMismatchedHeads(t *testing.T) {
 	writeJSON(t, sourceReport, source)
 	writeJSON(t, targetReport, target)
 
-	result := runScriptNoCheck(t, "skills/vouch-transfer-roadmap/scripts/build_transfer_plan.go",
+	result := runScriptNoCheck(t, "skills/knowledge-transfer/scripts/build_transfer_plan.go",
 		"--source-report", sourceReport,
 		"--target-report", targetReport,
 		"--out", outPath,
