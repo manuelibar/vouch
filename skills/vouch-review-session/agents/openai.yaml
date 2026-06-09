@@ -1,0 +1,4 @@
+interface:
+  display_name: "VOUCH Review Session"
+  short_description: "Guide human review with VOUCH records."
+  default_prompt: "Use VOUCH review session to resolve scopes, guide review, and emit a compliant record JSON payload."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "VOUCH Transfer Roadmap"
+  short_description: "Plan handoffs from VOUCH coverage."
+  default_prompt: "Use VOUCH transfer roadmap to compare source and target reports and produce a scoped transfer plan."
